@@ -1,14 +1,18 @@
-# CS-250: Software Development Lifecycle
+# Sprint review and retrospective
 
-## Overview
+**Southern New Hampshire University · CS 250 · Software Development Lifecycle**
 
-This repository contains coursework and project artifacts completed for CS-250: Software Development Lifecycle. The course focused on Agile and Scrum methodologies, sprint planning, user stories, and team collaboration throughout the software development process.
+[Open the sprint review and retrospective (Word)](./Sprint-Review-and-Retrospective.docx)
 
-## Course Artifact
+A sprint review asks what the team delivered and how well it met the user’s needs. A retrospective asks how the team worked together and what to change next time. My coursework covers both sides of that feedback loop.
 
-* Sprint Review and Retrospective
+## From a request to a testable story
 
-This artifact demonstrates the use of Agile practices to evaluate project progress, reflect on completed work, and identify opportunities for improvement.
+Here’s an example using my [Airgead Banking calculator](https://github.com/JohnRugglesDEV/cs210-airgead-banking) to illustrate the process.
+
+> As a saver, I want to compare two balances so I can see the effect of a monthly deposit.
+
+With a starting balance of $1,000 and zero interest, a $50 monthly deposit should produce $1,600 after one year. The comparison without deposits should still show $1,000. That gives the team a concrete way to check the request before adding more complex scenarios.
 
 ## Reflection
 
